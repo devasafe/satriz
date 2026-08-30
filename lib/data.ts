@@ -102,6 +102,111 @@ export const PROJETOS: Projeto[] = [
   },
 ];
 
+// ─── Página /asafe (portfólio do dev) ──────────────────────────────────────
+
+export const ASAFE = {
+  nome: "Asafe Mota",
+  nomeCompleto: "Asafe da Silva Mota Oliveira",
+  papel: "Full Stack Developer",
+  local: "Cabo Frio, RJ",
+  disponivel: "Disponível para vagas de Dev Full Stack",
+  pitch:
+    "Construo produtos web completos — do frontend à infraestrutura. Transformo ideias em sistemas reais que vão pro ar.",
+  techline: "Next.js · Node.js · PostgreSQL · Docker · React",
+  github: "https://github.com/devasafe",
+  linkedin: "https://www.linkedin.com/in/devasafemota/",
+  curriculo: "/curriculo-asafe.pdf", // colocar o PDF em public/
+} as const;
+
+export const EXPERIENCIA = [
+  {
+    org: "Satriz Studio",
+    papel: "Full Stack Developer & Fundador",
+    periodo: "2024 — atual",
+    texto:
+      "Fundei o estúdio e construo sites, sistemas e produtos digitais de ponta a ponta — do briefing ao deploy. É onde afio o ofício em projetos reais de clientes.",
+  },
+  {
+    org: "TecCode",
+    papel: "Desenvolvedor de Software",
+    periodo: "2023 — atual",
+    texto:
+      "Desenvolvi e mantenho o sistema de ordens de serviço em uso diário na operação da assistência técnica — do banco à interface.",
+  },
+] as const;
+
+export type Case = {
+  nome: string;
+  tipo: string;
+  ano: string;
+  status?: string;
+  papel: string[];
+  stack: string[];
+  desafios: string;
+  href?: string;
+  flagship?: boolean;
+  mobile?: boolean; // exibe num mockup de celular em vez de navegador
+  img?: string; // print/poster (opcional) em public/
+  video?: string; // vídeo do sistema (opcional) — autoplay loop mudo
+};
+
+export const CASES: Case[] = [
+  {
+    nome: "DROP",
+    tipo: "Marketplace / delivery",
+    ano: "2026",
+    status: "Em produção",
+    flagship: true,
+    mobile: true,
+    img: "/projects/drop-poster.jpg",
+    video: "/projects/drop.mp4",
+    papel: ["Arquitetura", "Backend", "Frontend", "Banco de dados", "Pagamentos", "Infra & deploy"],
+    stack: ["Next.js", "Node.js", "PostgreSQL", "Prisma", "Socket.io", "Docker", "MapLibre"],
+    desafios:
+      "Fluxo financeiro com carteiras e custódia, painéis de lojista e motoboy, pedidos em tempo real, mapa próprio com rastreio de GPS e deploy em VPS.",
+    href: "https://dropapp.com.br",
+  },
+  {
+    nome: "TecCode",
+    tipo: "Sistema de ordens de serviço",
+    ano: "2025",
+    status: "Usuários reais",
+    papel: ["Backend", "Frontend", "Banco de dados", "Autenticação"],
+    stack: ["Next.js", "TypeScript", "MongoDB", "NextAuth"],
+    desafios:
+      "Ciclo completo da OS (abertura → conclusão) e controle de pagamento — em uso diário numa assistência técnica.",
+    img: "/projects/techcode.jpg",
+    video: "/projects/techcode.mp4",
+  },
+  {
+    nome: "Corretores",
+    tipo: "SaaS multi-tenant para corretores",
+    ano: "2026",
+    papel: ["Fullstack", "Multi-tenant", "Pagamentos"],
+    stack: ["Next.js", "TypeScript", "MongoDB", "NextAuth", "Asaas"],
+    desafios:
+      "Cada corretor com site editável, cobrança recorrente e domínio próprio — resolvido por subdomínio via middleware.",
+    img: "/projects/corretores.jpg",
+    video: "/projects/corretores.mp4",
+  },
+  {
+    nome: "Acapulco",
+    tipo: "Plataforma de investimento",
+    ano: "2025",
+    papel: ["Fullstack", "Dashboard"],
+    stack: ["React", "Node.js", "Express", "MongoDB", "Recharts"],
+    desafios: "Rendimento programado, sistema de indicação e dashboard com gráficos de carteira.",
+    img: "/projects/acapulco.jpg",
+    video: "/projects/acapulco.mp4",
+  },
+];
+
+export const STACK_GRUPOS = [
+  { label: "Frontend", items: ["React", "Next.js", "TypeScript", "Tailwind"] },
+  { label: "Backend", items: ["Node.js", "Express", "APIs REST", "Prisma", "Socket.io"] },
+  { label: "Banco & Infra", items: ["PostgreSQL", "MongoDB", "Docker", "VPS", "Git"] },
+] as const;
+
 // Papéis abertos no club.
 export const PAPEIS = [
   "Desenvolvedor(a)",
