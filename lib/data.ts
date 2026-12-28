@@ -94,12 +94,6 @@ export const PROJETOS: Projeto[] = [
     ano: "2026",
     href: "https://dropapp.com.br",
   },
-  {
-    nome: "Acapulco",
-    tipo: "Plataforma de investimento",
-    ano: "2025",
-    href: "https://acapulco.vercel.app",
-  },
 ];
 
 // ─── Página /asafe (portfólio do dev) ──────────────────────────────────────
