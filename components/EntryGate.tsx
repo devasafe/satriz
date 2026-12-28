@@ -15,6 +15,8 @@ export default function EntryGate() {
 
   useEffect(() => {
     if (sessionStorage.getItem(KEY)) return;
+    // /asafe é o portfólio para recrutadores: entra direto, sem o convite do coletivo.
+    if (/^\/asafe\/?$/.test(window.location.pathname)) return;
 
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     setPhase("splash");
