@@ -105,7 +105,7 @@ export const ASAFE = {
   local: "Cabo Frio, RJ",
   disponivel: "Disponível para vagas full stack e de IA aplicada",
   pitch:
-    "Projeto e coloco no ar produtos completos, do banco à interface. Uso agentes de IA no desenvolvimento e integro modelos de linguagem e visão dentro dos produtos.",
+    "Projeto e coloco no ar produtos completos, do banco à interface. Trabalho orquestrando agentes de IA, com skills, arquitetura, revisão e testes definidos por mim.",
   techline: "TypeScript · Next.js · Node.js · PostgreSQL · Claude",
   github: "https://github.com/devasafe",
   linkedin: "https://www.linkedin.com/in/devasafemota/",
@@ -118,7 +118,7 @@ export const EXPERIENCIA = [
     papel: "Fundador e Desenvolvedor Full Stack",
     periodo: "jun/2026 — atual",
     texto:
-      "Construí o marketplace de delivery: web, API, painel administrativo e app Android, com pagamentos reais e cadastro de produto por foto com o Claude.",
+      "Construí o marketplace de delivery: web, API, painel administrativo e app Android, com pagamentos reais. Criei skills de arquitetura, backend e frontend para que os agentes sigam os padrões do projeto.",
   },
   {
     org: "Satriz",
@@ -164,7 +164,7 @@ export const CASES: Case[] = [
     papel: ["Arquitetura", "Backend", "Frontend", "Banco de dados", "Pagamentos", "IA no produto", "Infra & deploy"],
     stack: ["Next.js", "Node.js", "PostgreSQL", "Prisma", "Socket.io", "Docker", "MapLibre", "Claude"],
     desafios:
-      "PIX e cartão com recebimento direto na conta da loja, repasse automático ao entregador, chat e rastreio em tempo real. O lojista fotografa a peça e o Claude preenche o cadastro, com resposta validada e teto mensal de gasto.",
+      "PIX e cartão com recebimento direto na conta da loja, repasse automático ao entregador, chat e rastreio em tempo real. O cadastro de produto também pode ser preenchido por foto, com o Claude.",
     href: "https://dropapp.com.br",
   },
   {
@@ -174,7 +174,7 @@ export const CASES: Case[] = [
     papel: ["Fullstack", "Mobile", "IA no produto"],
     stack: ["React Native", "Node.js", "Express", "MongoDB", "Gemini"],
     desafios:
-      "O coach considera perfil, plano e consumo do dia, gera treino e dieta e estima refeições por foto. Se um provedor de IA falha, outro assume.",
+      "Três agentes revisam o código: backend, app e compatibilidade com quem já usa. No produto, o coach gera treino e dieta, e outro provedor de IA assume se o principal falhar.",
   },
   {
     nome: "TecCode",
@@ -201,21 +201,21 @@ export const CASES: Case[] = [
 
 export const COMO_USO_IA = [
   {
-    titulo: "Regras primeiro",
-    texto: "Nos projetos principais, deixo as decisões de arquitetura e os limites escritos antes do código.",
-  },
-  {
     titulo: "Agentes com função definida",
-    texto: "No FitSocial, há revisores separados para backend, app e compatibilidade com quem já usa.",
+    texto: "No FitSocial, separei a revisão entre três agentes. Um deles só responde: o que isso quebra para quem já usa?",
   },
   {
-    titulo: "Teste e revisão antes de publicar",
-    texto: "Sugestão de agente é conferida antes de entrar.",
+    titulo: "Skills com os padrões do projeto",
+    texto: "Na DROP, skills de arquitetura, backend e frontend levam as regras do projeto para dentro do agente.",
+  },
+  {
+    titulo: "A decisão é minha",
+    texto: "Defino a arquitetura e os limites, confiro o que o agente sugere e testo antes de publicar.",
   },
 ] as const;
 
 export const STACK_GRUPOS = [
-  { label: "IA", items: ["Claude Code", "API da Anthropic", "Gemini", "Groq"] },
+  { label: "IA", items: ["Claude Code", "Agentes", "Skills", "API da Anthropic", "Gemini", "Groq"] },
   { label: "Frontend", items: ["React", "Next.js", "TypeScript", "Tailwind"] },
   { label: "Backend", items: ["Node.js", "Express", "APIs REST", "Prisma", "Socket.io"] },
   { label: "Banco & Infra", items: ["PostgreSQL", "MongoDB", "Docker", "VPS", "Git"] },

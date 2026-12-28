@@ -4,7 +4,7 @@ import { ASAFE, EXPERIENCIA, CASES, COMO_USO_IA, STACK_GRUPOS, CONTACT_EMAIL } f
 export const metadata: Metadata = {
   title: "Asafe Mota | Desenvolvedor Full Stack e Engenharia com IA",
   description:
-    "Portfólio de Asafe Mota, desenvolvedor full stack. Produtos completos no ar, feitos com agentes de IA e com IA dentro do produto.",
+    "Portfólio de Asafe Mota, desenvolvedor full stack. Produtos completos no ar, construídos com orquestração de agentes de IA, skills próprias, revisão e testes.",
 };
 
 const PLACEHOLDER_BG =
@@ -125,6 +125,22 @@ export default function AsafePage() {
         </div>
       </section>
 
+      {/* COMO USO IA */}
+      <section className="border-t border-line py-20 md:py-28">
+        <div className="shell">
+          <p className="eyebrow">Engenharia com IA</p>
+          <h2 className="mt-5 font-display text-3xl font-bold tracking-tight sm:text-4xl">Como orquestro agentes</h2>
+          <div className="mt-10 grid gap-10 sm:grid-cols-3">
+            {COMO_USO_IA.map((i) => (
+              <div key={i.titulo}>
+                <h3 className="font-display text-lg font-bold tracking-tight sm:text-xl">{i.titulo}</h3>
+                <p className="mt-3 text-bone-dim">{i.texto}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* EXPERIÊNCIA */}
       <section className="border-t border-line py-20 md:py-28">
         <div className="shell">
@@ -215,22 +231,6 @@ export default function AsafePage() {
                   </div>
                 </div>
               </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* COMO USO IA */}
-      <section className="border-t border-line py-20 md:py-28">
-        <div className="shell">
-          <p className="eyebrow">Engenharia com IA</p>
-          <h2 className="mt-5 font-display text-3xl font-bold tracking-tight sm:text-4xl">Como trabalho com IA</h2>
-          <div className="mt-10 grid gap-10 sm:grid-cols-3">
-            {COMO_USO_IA.map((i) => (
-              <div key={i.titulo}>
-                <h3 className="font-display text-lg font-bold tracking-tight sm:text-xl">{i.titulo}</h3>
-                <p className="mt-3 text-bone-dim">{i.texto}</p>
-              </div>
             ))}
           </div>
         </div>
