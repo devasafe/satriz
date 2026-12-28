@@ -191,8 +191,6 @@ export const CASES: Case[] = [
     stack: ["Next.js", "TypeScript", "MongoDB", "NextAuth"],
     desafios:
       "Ciclo completo da OS, da abertura à conclusão, controle de pagamento e transcrição de áudio por IA. Em uso diário numa assistência técnica.",
-    img: "/projects/techcode.jpg",
-    video: "/projects/techcode.mp4",
   },
   {
     nome: "Corretores",
