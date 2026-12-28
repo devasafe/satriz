@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { ASAFE, EXPERIENCIA, CASES, STACK_GRUPOS, CONTACT_EMAIL } from "@/lib/data";
+import { ASAFE, EXPERIENCIA, CASES, COMO_USO_IA, STACK_GRUPOS, CONTACT_EMAIL } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Asafe Mota — Full Stack Developer",
+  title: "Asafe Mota | Desenvolvedor Full Stack e Engenharia com IA",
   description:
-    "Portfólio de Asafe Mota, desenvolvedor full stack. Produtos web completos, do frontend à infraestrutura — vários já em produção.",
+    "Portfólio de Asafe Mota, desenvolvedor full stack. Produtos completos no ar, feitos com agentes de IA e com IA dentro do produto.",
 };
 
 const PLACEHOLDER_BG =
@@ -220,12 +220,28 @@ export default function AsafePage() {
         </div>
       </section>
 
+      {/* COMO USO IA */}
+      <section className="border-t border-line py-20 md:py-28">
+        <div className="shell">
+          <p className="eyebrow">Engenharia com IA</p>
+          <h2 className="mt-5 font-display text-3xl font-bold tracking-tight sm:text-4xl">Como trabalho com IA</h2>
+          <div className="mt-10 grid gap-10 sm:grid-cols-3">
+            {COMO_USO_IA.map((i) => (
+              <div key={i.titulo}>
+                <h3 className="font-display text-lg font-bold tracking-tight sm:text-xl">{i.titulo}</h3>
+                <p className="mt-3 text-bone-dim">{i.texto}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* STACK */}
       <section className="border-t border-line py-20 md:py-28">
         <div className="shell">
           <p className="eyebrow">Stack</p>
           <h2 className="mt-5 font-display text-3xl font-bold tracking-tight sm:text-4xl">Ferramentas do dia a dia</h2>
-          <div className="mt-10 grid gap-10 sm:grid-cols-3">
+          <div className="mt-10 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
             {STACK_GRUPOS.map((g) => (
               <div key={g.label}>
                 <p className="font-mono text-xs uppercase tracking-[0.1em] text-bone-dim">{g.label}</p>
@@ -243,8 +259,7 @@ export default function AsafePage() {
         <div className="shell">
           <p className="eyebrow">Sobre</p>
           <p className="mt-6 max-w-2xl font-display text-2xl font-medium leading-snug tracking-tight sm:text-3xl">
-            Desenvolvedor full stack que aprende construindo — projetos reais, completos,{" "}
-            <span className="text-flush">rodando em produção</span>. Fundei a Satriz pra afiar o ofício, e busco minha primeira vaga formal num time pra crescer rápido.
+            Desenvolvedor full stack com produtos <span className="text-flush">rodando em produção</span>. Tecnólogo em Desenvolvimento Full Stack pela Estácio, concluído em dez/2026. Busco um time de produto para construir com IA e com critério de engenharia.
           </p>
         </div>
       </section>
@@ -253,7 +268,7 @@ export default function AsafePage() {
       <section className="border-t border-line py-24 text-center md:py-32">
         <div className="shell">
           <h2 className="font-display text-4xl font-extrabold tracking-tight sm:text-6xl">
-            Vamos conversar sobre a<br /><span className="text-flush">primeira vaga?</span>
+            Vamos construir<br /><span className="text-flush">juntos?</span>
           </h2>
           <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
             <a href={`mailto:${CONTACT_EMAIL}`} className="rounded-full bg-flush px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-bone">

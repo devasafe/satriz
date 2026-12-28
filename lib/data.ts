@@ -107,12 +107,12 @@ export const PROJETOS: Projeto[] = [
 export const ASAFE = {
   nome: "Asafe Mota",
   nomeCompleto: "Asafe da Silva Mota Oliveira",
-  papel: "Full Stack Developer",
+  papel: "Desenvolvedor Full Stack | Engenharia com IA",
   local: "Cabo Frio, RJ",
-  disponivel: "Disponível para vagas de Dev Full Stack",
+  disponivel: "Disponível para vagas full stack e de IA aplicada",
   pitch:
-    "Construo produtos web completos — do frontend à infraestrutura. Transformo ideias em sistemas reais que vão pro ar.",
-  techline: "Next.js · Node.js · PostgreSQL · Docker · React",
+    "Projeto e coloco no ar produtos completos, do banco à interface. Uso agentes de IA no desenvolvimento e integro modelos de linguagem e visão dentro dos produtos.",
+  techline: "TypeScript · Next.js · Node.js · PostgreSQL · Claude",
   github: "https://github.com/devasafe",
   linkedin: "https://www.linkedin.com/in/devasafemota/",
   curriculo: "/curriculo-asafe.pdf", // colocar o PDF em public/
@@ -120,18 +120,25 @@ export const ASAFE = {
 
 export const EXPERIENCIA = [
   {
-    org: "Satriz Studio",
-    papel: "Full Stack Developer & Fundador",
+    org: "DROP",
+    papel: "Fundador e Desenvolvedor Full Stack",
+    periodo: "jun/2026 — atual",
+    texto:
+      "Construí o marketplace de delivery: web, API, painel administrativo e app Android, com pagamentos reais e cadastro de produto por foto com o Claude.",
+  },
+  {
+    org: "Satriz",
+    papel: "Fundador e Desenvolvedor Full Stack",
     periodo: "2024 — atual",
     texto:
-      "Fundei o estúdio e construo sites, sistemas e produtos digitais de ponta a ponta — do briefing ao deploy. É onde afio o ofício em projetos reais de clientes.",
+      "Construo sites e sistemas para clientes, do levantamento de requisitos ao deploy e à manutenção.",
   },
   {
     org: "TecCode",
-    papel: "Desenvolvedor de Software",
-    periodo: "2023 — atual",
+    papel: "Técnico em Eletrônica e Desenvolvedor do sistema interno",
+    periodo: "2021 — atual",
     texto:
-      "Desenvolvi e mantenho o sistema de ordens de serviço em uso diário na operação da assistência técnica — do banco à interface.",
+      "Em 2026, criei por iniciativa própria o sistema de ordens de serviço usado no dia a dia da empresa, com transcrição de áudio por IA.",
   },
 ] as const;
 
@@ -160,21 +167,30 @@ export const CASES: Case[] = [
     mobile: true,
     img: "/projects/drop-poster.jpg",
     video: "/projects/drop.mp4",
-    papel: ["Arquitetura", "Backend", "Frontend", "Banco de dados", "Pagamentos", "Infra & deploy"],
-    stack: ["Next.js", "Node.js", "PostgreSQL", "Prisma", "Socket.io", "Docker", "MapLibre"],
+    papel: ["Arquitetura", "Backend", "Frontend", "Banco de dados", "Pagamentos", "IA no produto", "Infra & deploy"],
+    stack: ["Next.js", "Node.js", "PostgreSQL", "Prisma", "Socket.io", "Docker", "MapLibre", "Claude"],
     desafios:
-      "Fluxo financeiro com carteiras e custódia, painéis de lojista e motoboy, pedidos em tempo real, mapa próprio com rastreio de GPS e deploy em VPS.",
+      "PIX e cartão com recebimento direto na conta da loja, repasse automático ao entregador, chat e rastreio em tempo real. O lojista fotografa a peça e o Claude preenche o cadastro, com resposta validada e teto mensal de gasto.",
     href: "https://dropapp.com.br",
+  },
+  {
+    nome: "FitSocial",
+    tipo: "Rede social de treino com coach de IA",
+    ano: "2026",
+    papel: ["Fullstack", "Mobile", "IA no produto"],
+    stack: ["React Native", "Node.js", "Express", "MongoDB", "Gemini"],
+    desafios:
+      "O coach considera perfil, plano e consumo do dia, gera treino e dieta e estima refeições por foto. Se um provedor de IA falha, outro assume.",
   },
   {
     nome: "TecCode",
     tipo: "Sistema de ordens de serviço",
-    ano: "2025",
+    ano: "2026",
     status: "Usuários reais",
     papel: ["Backend", "Frontend", "Banco de dados", "Autenticação"],
     stack: ["Next.js", "TypeScript", "MongoDB", "NextAuth"],
     desafios:
-      "Ciclo completo da OS (abertura → conclusão) e controle de pagamento — em uso diário numa assistência técnica.",
+      "Ciclo completo da OS, da abertura à conclusão, controle de pagamento e transcrição de áudio por IA. Em uso diário numa assistência técnica.",
     img: "/projects/techcode.jpg",
     video: "/projects/techcode.mp4",
   },
@@ -189,19 +205,25 @@ export const CASES: Case[] = [
     img: "/projects/corretores.jpg",
     video: "/projects/corretores.mp4",
   },
-  {
-    nome: "Acapulco",
-    tipo: "Plataforma de investimento",
-    ano: "2025",
-    papel: ["Fullstack", "Dashboard"],
-    stack: ["React", "Node.js", "Express", "MongoDB", "Recharts"],
-    desafios: "Rendimento programado, sistema de indicação e dashboard com gráficos de carteira.",
-    img: "/projects/acapulco.jpg",
-    video: "/projects/acapulco.mp4",
-  },
 ];
 
+export const COMO_USO_IA = [
+  {
+    titulo: "Regras primeiro",
+    texto: "Nos projetos principais, deixo as decisões de arquitetura e os limites escritos antes do código.",
+  },
+  {
+    titulo: "Agentes com função definida",
+    texto: "No FitSocial, há revisores separados para backend, app e compatibilidade com quem já usa.",
+  },
+  {
+    titulo: "Teste e revisão antes de publicar",
+    texto: "Sugestão de agente é conferida antes de entrar.",
+  },
+] as const;
+
 export const STACK_GRUPOS = [
+  { label: "IA", items: ["Claude Code", "API da Anthropic", "Gemini", "Groq"] },
   { label: "Frontend", items: ["React", "Next.js", "TypeScript", "Tailwind"] },
   { label: "Backend", items: ["Node.js", "Express", "APIs REST", "Prisma", "Socket.io"] },
   { label: "Banco & Infra", items: ["PostgreSQL", "MongoDB", "Docker", "VPS", "Git"] },
