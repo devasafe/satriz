@@ -159,8 +159,7 @@ export const CASES: Case[] = [
     status: "Em produção",
     flagship: true,
     mobile: true,
-    img: "/projects/drop-poster.jpg",
-    video: "/projects/drop.mp4",
+    img: "/projects/drop-tela.jpg",
     papel: ["Arquitetura", "Backend", "Frontend", "Banco de dados", "Pagamentos", "IA no produto", "Infra & deploy"],
     stack: ["Next.js", "Node.js", "PostgreSQL", "Prisma", "Socket.io", "Docker", "MapLibre", "Claude"],
     desafios:
