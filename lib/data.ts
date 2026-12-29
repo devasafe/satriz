@@ -91,7 +91,7 @@ export const PROJETOS: Projeto[] = [
   {
     nome: "DROP",
     tipo: "Marketplace com delivery",
-    ano: "2026",
+    ano: "2025",
     href: "https://dropapp.com.br",
   },
 ];
@@ -116,7 +116,7 @@ export const EXPERIENCIA = [
   {
     org: "DROP",
     papel: "Fundador e Desenvolvedor Full Stack",
-    periodo: "jun/2026 — atual",
+    periodo: "jun/2025 — atual",
     texto:
       "Construí o marketplace de delivery: web, API, painel administrativo e app Android, com pagamentos reais. Criei skills de arquitetura, backend e frontend para que os agentes sigam os padrões do projeto.",
   },
@@ -155,7 +155,7 @@ export const CASES: Case[] = [
   {
     nome: "DROP",
     tipo: "Marketplace / delivery",
-    ano: "2026",
+    ano: "2025",
     status: "Em produção",
     flagship: true,
     mobile: true,
